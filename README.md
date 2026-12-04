@@ -9,7 +9,7 @@ Extensive Core Java coding including Java 8+ features, taking into account Colle
 
 Highly experienced in adapting to new technologies in a very short amount of time.
 
-**Connect:** [LinkedIn]([https://linkedin.com](https://www.linkedin.com/in/evan-giannopoulos)) | [Download PDF Resume](./EG_J2EE_FS_SE.pdf) | egworx@gmail.com
+**Connect:** [LinkedIn](https://www.linkedin.com/in/evan-giannopoulos) | [Download PDF Resume](./EG_J2EE_FS_SE.pdf) | egworx@gmail.com
 
 ---
 
